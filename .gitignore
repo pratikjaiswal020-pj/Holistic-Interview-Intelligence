@@ -1,0 +1,7 @@
+.venv/
+.venv.zip
+__pycache__/
+.vscode/
+*.pt
+node_modules/
+.DS_Store

@@ -1,0 +1,11 @@
+assemblyai
+fastapi
+pydantic
+ultralytics
+textblob
+opencv-python
+numpy
+google-genai
+uvicorn
+python-multipart
+python-dotenv
